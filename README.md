@@ -1,79 +1,37 @@
-# Welcome to React Router!
+# alshahriah.com
 
-A modern, production-ready template for building full-stack React applications using React Router.
+Personal portfolio and editorial brief for **Al Shahriah** — Full-Stack Developer & Co-founder at [Sky High Management](https://skyhighmanagement.in/).
 
-## Features
+Built with **React Router**, **React 19**, **Tailwind CSS v4**, **TypeScript**, and **Cloudflare Workers**.
 
-- 🚀 Server-side rendering
-- ⚡️ Hot Module Replacement (HMR)
-- 📦 Asset bundling and optimization
-- 🔄 Data loading and mutations
-- 🔒 TypeScript by default
-- 🎉 TailwindCSS for styling
-- 📖 [React Router docs](https://reactrouter.com/)
-
-## Getting Started
-
-### Installation
-
-Install the dependencies:
+## Scripts
 
 ```bash
-npm install
+# Install dependencies
+bun install
+
+# Start local dev server
+bun run dev
+
+# Generate types & typecheck
+bun run typecheck
+
+# Build client & SSR Worker bundles
+bun run build
+
+# Preview production build locally
+bun run preview
+
+# Deploy to Cloudflare Workers
+bun run deploy
 ```
 
-### Development
+## Structure
 
-Start the development server with HMR:
-
-```bash
-npm run dev
-```
-
-Your application will be available at `http://localhost:5173`.
-
-## Previewing the Production Build
-
-Preview the production build locally:
-
-```bash
-npm run preview
-```
-
-## Building for Production
-
-Create a production build:
-
-```bash
-npm run build
-```
-
-## Deployment
-
-Deployment is done using the Wrangler CLI.
-
-To build and deploy directly to production:
-
-```sh
-npm run deploy
-```
-
-To deploy a preview URL:
-
-```sh
-npx wrangler versions upload
-```
-
-You can then promote a version to production after verification or roll it out progressively.
-
-```sh
-npx wrangler versions deploy
-```
-
-## Styling
-
-This template comes with [Tailwind CSS](https://tailwindcss.com/) already configured for a simple default starting experience. You can use whatever CSS framework you prefer.
-
----
-
-Built with ❤️ using React Router.
+- `app/routes/home.tsx` — Main editorial brief route with SSR clock initialization, Open Graph, and `@graph` JSON-LD metadata
+- `app/routes/not-found.tsx` — Custom HTTP `404` catch-all route
+- `app/components/designs/EditorialLedger.tsx` — Sticky profile rail, experience timeline, writing modal reader, builds lab, and contact cards
+- `app/components/shared/PortfolioPrimitives.tsx` — Portrait, stack/social icons, and animated project stages
+- `app/data/portfolio.ts` — Portfolio profile, experience, essays, projects, and social links
+- `workers/app.ts` — Cloudflare Workers SSR fetch handler with security headers
+- `public/` — Favicons (`favicon.svg`, `favicon.ico`, `apple-touch-icon.png`), `og-image.png`, `robots.txt`, `sitemap.xml`, and `site.webmanifest`

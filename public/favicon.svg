@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="16" fill="#181615" />
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="none" stroke="#FFFDF9" stroke-opacity="0.14" stroke-width="1.5" />
+  <!-- Left ultramarine editorial fold -->
+  <path d="M16 46V20c0-2.2 1.8-4 4-4h12L24 46h-8Z" fill="#1E40FF" />
+  <!-- Center cream diagonal ribbon -->
+  <path d="M24 46 34 16h10L34 46H24Z" fill="#FFFDF9" />
+  <!-- Terracotta geometric accent -->
+  <circle cx="45" cy="40" r="6.5" fill="#C86446" />
+</svg>
